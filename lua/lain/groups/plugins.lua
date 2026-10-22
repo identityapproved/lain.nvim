@@ -282,6 +282,10 @@ M.OutlineStatusError = { fg = p.diag.error }
 M.OutlineStatusFt = { fg = p.syn.type }
 M.OutlineStatusProvider = { fg = p.syn.special }
 
+-- Not snacks groups: lain.snacks points snacks' lazygit theme at these.
+M.LainLazygitCherryPicked = { fg = p.ui.fg_on_fill, bg = p.ui.bg_fill }
+M.LainLazygitSelectedLine = { bg = p.ui.bg_select }
+
 M.SnacksNormal = { fg = p.ui.fg, bg = p.ui.bg_surface }
 M.SnacksNormalNC = { link = "SnacksNormal" }
 M.SnacksNotifierDebug = { fg = p.ui.fg, bg = p.ui.bg_surface }

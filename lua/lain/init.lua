@@ -49,6 +49,7 @@ function M.load()
   if M.config.terminal_colors then
     require("lain.terminal").apply()
   end
+  require("lain.snacks").apply()
 end
 
 return M

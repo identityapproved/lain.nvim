@@ -5,6 +5,7 @@ local ui = {
   bg = ramp.back_1,
   bg_surface = ramp.back_2,
   bg_hover = ramp.back_3,
+  bg_select = ramp.back_4,
   bg_fill = ramp.high_1,
   fg_on_fill = ramp.back_1,
   fg = ramp.high_1,

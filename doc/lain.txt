@@ -184,15 +184,23 @@ pills, for one. outline.nvim is a further case: it installs its defaults
 once at setup and never rebuilds them, so after a later :colorscheme its
 groups would be gone if lain did not define them.
 
+snacks.nvim themes lazygit from highlight groups, and two of its defaults
+cannot work against lain: lazygit paints the selected line's bg under each
+row's own fg, and snacks takes that bg from Visual, whose cream fill is
+Normal's fg. Cherry-picked commits fare the same. lain fills those entries
+of the snacks lazygit theme with LainLazygitSelectedLine and
+LainLazygitCherryPicked, skipping any key set in the snacks opts, and hands
+them back when another colorscheme loads. Retune them in on_highlights.
+
 ==============================================================================
 PALETTE                                                       *lain-palette*
 ==============================================================================
 
 Colors resolve through semantic tokens in lua/lain/palette.lua, never a
 raw hex. Every token binds to a step of the ramps in lua/lain/ramp.lua.
-    ui      ground and chrome: bg, bg_surface, bg_hover, bg_fill,
-            fg_on_fill, fg, fg_chrome, fg_dim, fg_muted, rule, decoration,
-            border, border_focus, accent, alert, alert_fg
+    ui      ground and chrome: bg, bg_surface, bg_hover, bg_select,
+            bg_fill, fg_on_fill, fg, fg_chrome, fg_dim, fg_muted, rule,
+            decoration, border, border_focus, accent, alert, alert_fg
     syn     syntax: text, type, string, punct, comment, keyword, preproc,
             fun, special
     diag    diagnostics: error, warn, info, hint, ok, warn_fill, ok_fill

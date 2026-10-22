@@ -382,6 +382,8 @@ IncSearch fg=000000 bg=FFB1C3
 Include -> PreProc
 Keyword -> Statement
 Label -> Statement
+LainLazygitCherryPicked fg=000000 bg=C1B48E
+LainLazygitSelectedLine bg=3A3A3A
 LazyBold bold
 LazyButton fg=CE7688
 LazyButtonActive fg=000000 bg=C1B48E

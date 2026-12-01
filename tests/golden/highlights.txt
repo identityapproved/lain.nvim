@@ -268,11 +268,11 @@ Define -> PreProc
 Delimiter fg=968C6E
 DiagnosticDeprecated fg=8A8A8A strikethrough
 DiagnosticError fg=FFB1C3
-DiagnosticFloatingError fg=FFDCB9 bg=930006
+DiagnosticFloatingError fg=CE7688 bg=2A171B
 DiagnosticFloatingHint fg=8A8A8A bg=1A1A1A
 DiagnosticFloatingInfo fg=A49978 bg=1A1A1A
 DiagnosticFloatingOk fg=FFDCB9 bg=60401D
-DiagnosticFloatingWarn fg=000000 bg=F9F06B
+DiagnosticFloatingWarn fg=968C6E bg=221F18
 DiagnosticHint fg=8A8A8A
 DiagnosticInfo fg=A49978
 DiagnosticOk fg=FFDCB9
@@ -292,11 +292,11 @@ DiagnosticVirtualLinesHint -> DiagnosticHint
 DiagnosticVirtualLinesInfo -> DiagnosticInfo
 DiagnosticVirtualLinesOk -> DiagnosticOk
 DiagnosticVirtualLinesWarn -> DiagnosticWarn
-DiagnosticVirtualTextError fg=FFDCB9 bg=930006
+DiagnosticVirtualTextError fg=CE7688 bg=2A171B
 DiagnosticVirtualTextHint fg=8A8A8A
 DiagnosticVirtualTextInfo fg=A49978
 DiagnosticVirtualTextOk fg=FFDCB9 bg=60401D
-DiagnosticVirtualTextWarn fg=000000 bg=F9F06B
+DiagnosticVirtualTextWarn fg=968C6E bg=221F18
 DiagnosticWarn fg=CE7688
 DiffAdd bg=332F24
 DiffChange bg=2A2A2A

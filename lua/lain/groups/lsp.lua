@@ -23,8 +23,8 @@ M.DiagnosticUnderlineInfo = { sp = p.diag.info, undercurl = true }
 M.DiagnosticUnderlineHint = { sp = p.diag.hint, undercurl = true }
 M.DiagnosticUnderlineOk = { sp = p.diag.ok, undercurl = true }
 
-M.DiagnosticVirtualTextError = { fg = p.ui.alert_fg, bg = p.ui.alert }
-M.DiagnosticVirtualTextWarn = { fg = p.ui.fg_on_fill, bg = p.diag.warn_fill }
+M.DiagnosticVirtualTextError = { fg = p.diag.error_soft, bg = p.diag.error_tint }
+M.DiagnosticVirtualTextWarn = { fg = p.diag.warn_soft, bg = p.diag.warn_tint }
 M.DiagnosticVirtualTextInfo = { fg = p.diag.info }
 M.DiagnosticVirtualTextHint = { fg = p.diag.hint }
 M.DiagnosticVirtualTextOk = { fg = p.diag.ok, bg = p.diag.ok_fill }
@@ -35,8 +35,8 @@ M.DiagnosticVirtualLinesInfo = { link = "DiagnosticInfo" }
 M.DiagnosticVirtualLinesHint = { link = "DiagnosticHint" }
 M.DiagnosticVirtualLinesOk = { link = "DiagnosticOk" }
 
-M.DiagnosticFloatingError = { fg = p.ui.alert_fg, bg = p.ui.alert }
-M.DiagnosticFloatingWarn = { fg = p.ui.fg_on_fill, bg = p.diag.warn_fill }
+M.DiagnosticFloatingError = { fg = p.diag.error_soft, bg = p.diag.error_tint }
+M.DiagnosticFloatingWarn = { fg = p.diag.warn_soft, bg = p.diag.warn_tint }
 M.DiagnosticFloatingInfo = { fg = p.diag.info, bg = p.ui.bg_surface }
 M.DiagnosticFloatingHint = { fg = p.diag.hint, bg = p.ui.bg_surface }
 M.DiagnosticFloatingOk = { fg = p.diag.ok, bg = p.diag.ok_fill }

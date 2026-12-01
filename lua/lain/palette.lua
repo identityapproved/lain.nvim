@@ -41,6 +41,11 @@ local diag = {
   ok = ramp.success_fg,
   warn_fill = ramp.warning_bg,
   ok_fill = ramp.success_bg,
+  -- Virtual text and floats: dark-tail tints, quiet beside code.
+  error_soft = ramp.fore_1,
+  error_tint = ramp.fore_11,
+  warn_soft = ramp.high_4,
+  warn_tint = ramp.high_12,
 }
 
 local diff = {

@@ -302,6 +302,7 @@ DiffAdd bg=332F24
 DiffChange bg=2A2A2A
 DiffDelete bg=381E24
 DiffText fg=FFDCB9 bg=4E4838
+Dimmed fg=968C6E
 Directory fg=CE7688
 EndOfBuffer fg=4A4A4A
 Error fg=FFDCB9 bg=930006
@@ -416,6 +417,8 @@ LspReferenceTarget bg=2A2A2A
 LspReferenceText bg=2A2A2A
 LspReferenceWrite bg=2A2A2A
 LspSignatureActiveParameter bg=2A2A2A
+MCursor fg=000000 bg=FFB1C3
+MCursorVisual -> Visual
 Macro -> PreProc
 MarkSignHL fg=FFB1C3
 MarkSignNumHL -> LineNr
@@ -552,6 +555,7 @@ SpellRare sp=A49978 undercurl
 Statement fg=CE7688
 StatusLine fg=CE7688 bg=1A1A1A
 StatusLineNC fg=968C6E bg=1A1A1A
+StatusLineRemote fg=000000 bg=FFB1C3 bold
 StatusLineTerm -> StatusLine
 StatusLineTermNC -> StatusLineNC
 StorageClass -> Type

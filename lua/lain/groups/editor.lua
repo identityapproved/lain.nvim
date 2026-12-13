@@ -13,6 +13,7 @@ M.CursorLine = { bg = p.ui.bg_surface }
 M.CursorLineFold = { link = "CursorLine" }
 M.CursorLineNr = { fg = p.ui.fg_chrome, bold = true }
 M.CursorLineSign = { link = "CursorLine" }
+M.Dimmed = { fg = p.ui.fg_dim }
 M.Directory = { fg = p.ui.fg_chrome }
 M.EndOfBuffer = { fg = p.ui.decoration }
 M.ErrorMsg = { fg = p.ui.alert_fg, bg = p.ui.alert }
@@ -30,6 +31,8 @@ M.IncSearch = { fg = p.ui.fg_on_fill, bg = p.ui.accent }
 M.LineNr = { fg = p.ui.rule }
 M.LineNrAbove = { link = "LineNr" }
 M.LineNrBelow = { link = "LineNr" }
+M.MCursor = { fg = p.ui.fg_on_fill, bg = p.ui.accent }
+M.MCursorVisual = { link = "Visual" }
 M.MatchParen = { fg = p.ui.accent, bold = true }
 M.ModeMsg = { fg = p.ui.fg_chrome, bold = true }
 M.MoreMsg = { fg = p.ui.fg_chrome }
@@ -61,6 +64,7 @@ M.SpellLocal = { undercurl = true, sp = p.diag.hint }
 M.SpellRare = { undercurl = true, sp = p.diag.info }
 M.StatusLine = { fg = p.ui.fg_chrome, bg = p.ui.bg_surface }
 M.StatusLineNC = { fg = p.ui.fg_dim, bg = p.ui.bg_surface }
+M.StatusLineRemote = { fg = p.ui.fg_on_fill, bg = p.ui.accent, bold = true }
 M.StatusLineTerm = { link = "StatusLine" }
 M.StatusLineTermNC = { link = "StatusLineNC" }
 M.Substitute = { fg = p.ui.fg_on_fill, bg = p.ui.bg_fill }

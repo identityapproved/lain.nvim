@@ -6,15 +6,15 @@ on:
   pull_request:
 
 jobs:
-  # The whole suite against the floor and nightly, installed from release
-  # tarballs because the distro packages lag and the point is to test the
-  # floor we claim. Nightly may fail: its churn is not ours.
+  # The whole suite against the floor, the latest release and nightly,
+  # installed from release tarballs because the distro packages lag and the
+  # point is to test the floor we claim. Nightly may fail: its churn is not ours.
   test:
     runs-on: ubuntu-latest
     strategy:
       fail-fast: false
       matrix:
-        nvim: ["v0.11.7", "nightly"]
+        nvim: ["v0.11.7", "stable", "nightly"]
     # Must evaluate to a boolean on every leg. Reading it from an `include:`
     # that only covers nightly left the floor leg with an empty string, which
     # is a validation error: the whole job was never created, and CI stayed

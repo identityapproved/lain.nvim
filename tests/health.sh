@@ -24,6 +24,7 @@ run() {
     XDG_STATE_HOME="$tmp/state" XDG_CACHE_HOME="$tmp/cache" \
     nvim --clean --headless -i NONE --cmd "set rtp+=$PWD" \
     -c "colorscheme lain" -c "checkhealth lain" \
+    -c "lua vim.wait(10000, function() return vim.bo.filetype == 'checkhealth' end)" \
     -c "write! $tmp/$name" -c "qa!" >"$tmp/$name.out" 2>"$tmp/$name.err"; then
     status=0
   else
